@@ -1,7 +1,7 @@
 ## Orchnes 360
 
-Open-source **Agent Skills** that take any AI from idea to a running business, in any AI tool
-(Claude Code, Codex, Cursor, Copilot, Gemini CLI and more).
+Open-source **Agent Skills** for software development, research, security and business workflows.
+The skills describe reusable procedures and approval boundaries for compatible agents, including Claude Code, Codex, Cursor, Copilot and Gemini CLI. They are not a hosted autonomous service.
 
 [![Website](https://img.shields.io/badge/web-orchnes.com-111111)](https://orchnes.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-orchnes-0A66C2)](https://www.linkedin.com/company/orchnes)
@@ -10,9 +10,9 @@ Open-source **Agent Skills** that take any AI from idea to a running business, i
 | Repository | What it is |
 |---|---|
 | [**orchnes-360**](https://github.com/orchnesai/orchnes-360) | 26 skills: planning, software engineering, security, infrastructure, company setup, commerce, growth, research, analysis, daily assistant |
-| [**orchnes-cli**](https://github.com/orchnesai/orchnes-cli) | Rust CLI: install skills into any agent, export to 9 formats, route tasks to model tiers, call any LLM through one gateway |
+| [**orchnes-cli**](https://github.com/orchnesai/orchnes-cli) | Rust CLI: validate, install and export skills to nine formats, route tasks to model tiers, and call supported OpenAI-compatible or Anthropic models |
 
-**Get started:** `/plugin marketplace add orchnesai/orchnes-360` in Claude Code, or see the [install guide](https://github.com/orchnesai/orchnes-360#readme) for other tools.
+**Get started:** see the [installation guide](https://github.com/orchnesai/orchnes-360#install) for your tool, or [try the CLI locally without a model API key](https://github.com/orchnesai/orchnes-cli#first-run-a-portable-skill-no-api-key). The CLI and skills are MIT-licensed; external model providers may charge for inference.
 
 **Principles:** short and evidence-based answers, no false "done", human approval for irreversible steps, lowest-cost option first.
 
